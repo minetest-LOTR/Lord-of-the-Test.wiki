@@ -1,1 +1,1 @@
-This is the wiki for the Lord of the Rings Minetest modpack/gamemode.
+This is the wiki for the Lord of the Rings Minetest modpack/gamemode.![](http://i.imgur.com/UNfgMTP.png)
