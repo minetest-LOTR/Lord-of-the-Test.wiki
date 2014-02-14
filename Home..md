@@ -1,0 +1,1 @@
+This is the wiki for the Lord of the Rings Minetest modpack/gamemode.
