@@ -1,0 +1,159 @@
+## Non-Hostile Mobs
+### Elf
+* Health = 10
+* Armor = 100
+* Water Damage = 1
+* Lava Damage = 10
+* Light Damage = 0
+* Spawns On = default:leaves
+* Drops = None
+
+### Ent
+* Health = 20
+* Armor = 100
+* Water Damage = 0
+* Lava Damage = 20
+* Light Damage = 0
+* Spawns On = default:leaves
+* Drops = default:tree, chance = 1 out of 10, min = 5, max = 10
+
+### Rohan Guard
+* Health = 10
+* Armor = 200
+* Water Damage = 1
+* Lava Damage = 5
+* Light Damage = 0
+* Spawns On = default:grass_...
+* Drops = default:sword_stone, chance = 1 out of 100, min = 1, max = 1
+
+### Gondor Guard
+* Health = 10
+* Armor = 200
+* Water Damage = 1
+* Lava Damage = 5
+* Light Damage = 0
+* Spawns On = default:dirt_with_grass
+* Drops = bones:bones, chance = 1 out of 1, min = 1, max = 1
+
+### Hobbit
+* Health = 5
+* Armor = 100
+* Water Damage = 1
+* Lava Damage = 5
+* Light Damage = 0
+* Spawns On = flowers:...
+* Drops = flowers:rose, chance = 1 out of 1, min = 1, max = 1
+
+### Dwarf
+* Health = 10
+* Armor = 200
+* Water Damage = 0
+* Lava Damage = 10
+* Light Damage = 0
+* Spawns On = default:stone
+* Drops = default:diamond, chance = 1 out of 30, min = 1, max = 2
+
+## Hostile Mobs
+### Dunlending
+* Health = 5
+* Armor = 100
+* Damage = 4
+* Water Damage = 5
+* Lava Damage = 5
+* Light Damage = 0
+* Spawns On = default:dirt_with_grass
+* Drops = default:axe_stone, chance = 1 out of 100, _**min = 1, max = 1**_
+
+### Orc
+* Health = 7
+* Armor = 100
+* Damage = 2
+* Water Damage = 5
+* Lava Damage = 7
+* Light Damage = 0
+* Spawns On = default:desert_sand
+* Drops = bones:bones, chance = 1 out of 1, min = 1, max = 1
+
+### Uruk Hai
+* Health = 10
+* Armor = 200
+* Damage = 4
+* Water Damage = 0
+* Lava Damage = 5
+* Light Damage = 0
+* Spawns On = default:desert_sand
+* Drops = default:sword_steel, chance = 1 out of 100, min = 1, max = 1
+
+### Battle Troll
+* Health = 25
+* Armor = 100
+* Damage = 5
+* Water Damage = 5
+* Lava Damage = 1
+* Light Damage = 0
+* Spawns On = default:desert_sand
+* Drops = bones:bones, chance = 1 out of 1, min = 3, max = 3
+
+### Half Troll
+* Health = 10
+* Armor = 100
+* Damage = 8
+* Water Damage = 0
+* Lava Damage = 10
+* Light Damage = 10
+* Spawns On = default:desert_sand
+* Drops = default:sword_steel, chance = 1 out of 100, min = 1, max = 1
+
+### Dead Men
+* Health = 1
+* Armor = Unlimited
+* Damage = 2
+* Water Damage = 0
+* Lava Damage = 0
+* Light Damage = 1
+* Spawns On = default:stone
+* Drops = None
+
+### Troll
+* Health = 15
+* Armor = 100
+* Damage = 10
+* Water Damage = 0
+* Lava Damage = 0
+* Light Damage = 15
+* Spawns On = default:stone
+* Drops = default:stone, chance = 1 out of 1, min = 5, max = 7
+
+## Bosses
+### Nazgul
+* Health = 50
+* Armor = 100
+* Damage = 10
+* Arrow Damage = Medium
+* Water Damage = 10
+* Lava Damage = 0
+* Light Damage = 0
+* Spawns On = default:stone
+* Drops = lottores:mithril_ingot, chance = 1 out of 1, min = 1, max = 2
+
+### Witch King
+* Health = 75
+* Armor = 50
+* Damage = 10
+* Arrow Damage = Medium
+* Water Damage = 10
+* Lava Damage = 0
+* Light Damage = 0
+* Spawns On = default:stone
+* Drops = lottores:mithril_ingot, chance = 1 out of 1, min = 5, max = 9
+
+### Balrog
+* Health = 100
+* Armor = 100
+* Damage = 20
+* Arrow Damage = High
+* Water Damage = 10
+* Lava Damage = 0
+* Light Damage = 0
+* Spawns On = default:stone
+* Drops = lottores:mithril_ingot, chance = 1 out of 1, min = 50, max = 99
