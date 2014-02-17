@@ -15,6 +15,6 @@ Rough Rock Ores are the second most rare ores. They will only spawn below the he
 Mithril Ores are the rarest ores in this mod. They will only spawn below the height of -150 in tiny numbers of 3. At the height of -301, they will spawn more common but will still spawn in the same numbers.
 ## Sea Ores
 ### Salt Ores
-In deep dirt oceans, salt ores can be found glowing.
+Below the height of -10, small clusters of 2 salt ores can be found in sand and they will increase to 5 below the height of -20, the lowest height you can find them in sand is -100.
 ### Pearl Ores
-In deep sand oceans, pearl ores can be found glowing.
+Below the height of -10, small clusters of 2 pearl ores can be found in sand and they will increase to 5 below the height of -20, the lowest height you can find them in sand is -100.
