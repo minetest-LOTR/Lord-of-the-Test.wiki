@@ -1,6 +1,7 @@
 ### Types of Materials of the tools.
 (From Weaking to Strongest)
 * Wood *
+* Stone *
 * Steel *
 * Copper *
 * Tin
