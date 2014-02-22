@@ -1,4 +1,4 @@
-Types of Materials of the tools.
+### Types of Materials of the tools.
 (From Weaking to Strongest)
 * Wood *
 * Steel *
@@ -13,7 +13,8 @@ Types of Materials of the tools.
 * Mithril
 
 *= Material in default minetest game
-Types of Tools and a brief description about them.
+
+### Types of Tools and a brief description about them
 * Battleaxe (Tools suitable for chopping trees and also mobs)
 * Dagger (Quick Tools although they do less damage)
 * Spears (Slow Tools that do good damage)
@@ -23,6 +24,6 @@ Types of Tools and a brief description about them.
 * Axe (Chopping Trees Tools)
 * Shovel (Digging Tools)
 
-### Special Weapons
+### Special Tools
 * Elf Sword (Speedy and powerful weapons but costly to craft)
 * Orc Sword (Orc Equipment, does fairly good damage and don't cost so much to craft)
