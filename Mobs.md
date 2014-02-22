@@ -62,7 +62,7 @@
 * Lava Damage = 5
 * Light Damage = 0
 * Spawns On = lottplants:mallos, lottplants:athelas, lottplants:pipeweed_wild, lottplants:corn_wild, lottplants:potato_wild, lottplants:mushroom_wild, lottplants:berries_wil, lottplants:turnips_wild, lottplants:tomatoes_wild, lottplants:cabbage_wild, lottplants:pilinehtar, lottplants:lebethrontree, lottplants:aldertree
-* Drops = default:axe_stone, chance = 1 out of 100, _**min = 1, max = 1**_
+* Drops = default:axe_stone, chance = 1 out of 100, min = 1, max = 1
 
 ### Orc
 * Health = 7
