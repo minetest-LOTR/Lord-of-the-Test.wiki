@@ -4,4 +4,16 @@ Planks are made by putting the trunk of the tree in the crafting grid.
 * Birch planks are made from the birch tree.
 * Alder planks are made from the alder tree.
 * Lebethron planks are made from the lebthron tree.
-### Idithilin
+
+### Ithildin
+* Ithildin is a block that either looks like normal stone or air during the day, but when night comes, it lights up, and the stone becomes passable...
+* Ithildin. During the day it is like nothing is there, but at night, it lights up.
+* Ithildin lamp. Same as above, except with a different texture.
+* Ithildin stone. Normal stone in the day, but at night, it lights up, and you can walk through it!
+* Ithildin stone lamp. As above, except with a different texture, and you can't walk through it.
+
+The recipe for Ithildin is this:
+* Mithril ingot & geodes crystal = Ithildin
+* Ithildin & stone = Ithildin stone
+* Ithildin & blue torch = Ithildin lamp
+* Ithildin lamp & stone =Ithildin stone lamp
