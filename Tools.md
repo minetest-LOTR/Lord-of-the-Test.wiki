@@ -32,37 +32,30 @@
 * Orc Sword (Orc Equipment, does fairly good damage and don't cost so much to craft)
 
 ### Crafting recipes
-Battleaxe:
-
+* Battleaxe:
 MSM
 
 MSM
 
 OSO
-
-Warhammer:
-
+* Warhammer:
 MMM
 
 MSM
 
 OSO
-
-Spear:
-
+* Spear:
 OMO
 
 MSM
 
 OSO
 
-Dagger:
-
+* Dagger:
 M
 
 S
-
-Elf sword:
+* Elf sword:
 
 O Si O
 
@@ -70,7 +63,7 @@ B Si B
 
 D S  D
 
-Orc sword:
+* Orc sword:
 
 O Si Si
 
@@ -78,8 +71,6 @@ O Si O
 
 O S  O
 
-Guide:
+* Guide:
 
-M = material, S = stick, O = nothing,
-
-Si = steel ingot, B = bronze ingot, D = diamond
+M = material, S = stick, O = nothing, Si = steel ingot, B = bronze ingot, D = diamond
