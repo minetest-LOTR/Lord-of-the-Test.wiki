@@ -5,7 +5,7 @@
 * Water Damage = 1
 * Lava Damage = 10
 * Light Damage = 0
-* Spawns On = default:leaves
+* Spawns On = lottplants:elanor, lottplants:niphredil, lottplants:lissuin, lottplants:mallorntree, lottplants:mallornleaf
 * Drops = None
 
 ### Ent
@@ -14,7 +14,7 @@
 * Water Damage = 0
 * Lava Damage = 20
 * Light Damage = 0
-* Spawns On = default:leaves
+* Spawns On = default:leaves, lottplants:birchtree, lottplants:birchleaf, lottplants:rowanleaf, lottplants:elmleaf, lottplants:asphodel, lottplants:anemones, lottplants:eglantive, lottplants:iris
 * Drops = default:tree, chance = 1 out of 10, min = 5, max = 10
 
 ### Rohan Guard
@@ -23,7 +23,7 @@
 * Water Damage = 1
 * Lava Damage = 5
 * Light Damage = 0
-* Spawns On = default:grass_...
+* Spawns On = lottplants:mallos, lottplants:athelas, lottplants:pipeweed_wild, lottplants:lebethrontree, lottplants:aldertree
 * Drops = default:sword_stone, chance = 1 out of 100, min = 1, max = 1
 
 ### Gondor Guard
@@ -32,7 +32,7 @@
 * Water Damage = 1
 * Lava Damage = 5
 * Light Damage = 0
-* Spawns On = default:dirt_with_grass
+* Spawns On = lottplants:mallos, lottplants:athelas, lottplants:pipeweed_wild, lottplants:corn_wild, lottplants:potato_wild, lottplants:mushroom_wild, lottplants:berries_wil, lottplants:turnips_wild, lottplants:tomatoes_wild, lottplants:cabbage_wild, lottplants:pilinehtar, lottplants:lebethrontree, lottplants:aldertree
 * Drops = bones:bones, chance = 1 out of 1, min = 1, max = 1
 
 ### Hobbit
@@ -61,7 +61,7 @@
 * Water Damage = 5
 * Lava Damage = 5
 * Light Damage = 0
-* Spawns On = default:dirt_with_grass
+* Spawns On = lottplants:mallos, lottplants:athelas, lottplants:pipeweed_wild, lottplants:corn_wild, lottplants:potato_wild, lottplants:mushroom_wild, lottplants:berries_wil, lottplants:turnips_wild, lottplants:tomatoes_wild, lottplants:cabbage_wild, lottplants:pilinehtar, lottplants:lebethrontree, lottplants:aldertree
 * Drops = default:axe_stone, chance = 1 out of 100, _**min = 1, max = 1**_
 
 ### Orc
@@ -71,7 +71,7 @@
 * Water Damage = 5
 * Lava Damage = 7
 * Light Damage = 0
-* Spawns On = default:desert_sand
+* Spawns On = lottmapgen:mordor_stone
 * Drops = bones:bones, chance = 1 out of 1, min = 1, max = 1
 
 ### Uruk Hai
@@ -81,7 +81,7 @@
 * Water Damage = 0
 * Lava Damage = 5
 * Light Damage = 0
-* Spawns On = default:desert_sand
+* Spawns On = lottmapgen:mordor_stone
 * Drops = default:sword_steel, chance = 1 out of 100, min = 1, max = 1
 
 ### Battle Troll
@@ -91,17 +91,17 @@
 * Water Damage = 5
 * Lava Damage = 1
 * Light Damage = 0
-* Spawns On = default:desert_sand
+* Spawns On = lottmapgen:mordor_stone
 * Drops = bones:bones, chance = 1 out of 1, min = 3, max = 3
 
 ### Half Troll
-* Health = 10
+* Health = 15
 * Armor = 100
 * Damage = 8
 * Water Damage = 0
 * Lava Damage = 10
-* Light Damage = 10
-* Spawns On = default:desert_sand
+* Light Damage = 0
+* Spawns On = lottmapgen:mordor_stone, default:snow, default:snowblock
 * Drops = default:sword_steel, chance = 1 out of 100, min = 1, max = 1
 
 ### Dead Men
@@ -121,7 +121,7 @@
 * Water Damage = 0
 * Lava Damage = 0
 * Light Damage = 15
-* Spawns On = default:stone
+* Spawns On = default:stone, default:snow, default:snowblock
 * Drops = default:stone, chance = 1 out of 1, min = 5, max = 7
 
 ## Bosses
@@ -134,6 +134,7 @@
 * Lava Damage = 0
 * Light Damage = 0
 * Spawns On = default:stone
+* Rarity = 1 out 10000 chance
 * Drops = lottores:mithril_ingot, chance = 1 out of 1, min = 1, max = 2
 
 ### Witch King
@@ -145,6 +146,7 @@
 * Lava Damage = 0
 * Light Damage = 0
 * Spawns On = default:stone
+* Rarity = 1 out 30000 chance
 * Drops = lottores:mithril_ingot, chance = 1 out of 1, min = 5, max = 9
 
 ### Balrog
@@ -156,4 +158,5 @@
 * Lava Damage = 0
 * Light Damage = 0
 * Spawns On = default:stone
+* Rarity = 1 out 70000 chance
 * Drops = lottores:mithril_ingot, chance = 1 out of 1, min = 50, max = 99
