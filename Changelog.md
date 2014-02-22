@@ -1,4 +1,4 @@
-Version 0.1.2
+# Version 0.1.2
 * Changed Spawning & Rarity of Mobs
 * Added lottmapgen & lottother & lottweapons
 * Changed Spawning of wild plants
