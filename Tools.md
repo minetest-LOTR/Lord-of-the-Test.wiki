@@ -31,30 +31,55 @@
 * Elf Sword (Speedy and powerful weapons but costly to craft)
 * Orc Sword (Orc Equipment, does fairly good damage and don't cost so much to craft)
 
-### Crafting recipe.
+### Crafting recipes
 Battleaxe:
+
 MSM
+
 MSM
+
 OSO
+
 Warhammer:
+
 MMM
+
 MSM
+
 OSO
+
 Spear:
+
 OMO
+
 MSM
+
 OSO
+
 Dagger:
+
 M
+
 S
+
 Elf sword:
+
 O Si O
+
 B Si B
+
 D S  D
+
 Orc sword:
+
 O Si Si
+
 O Si O
+
 O S  O
+
 Guide:
-M = material, S = stick, O = nothing
+
+M = material, S = stick, O = nothing,
+
 Si = steel ingot, B = bronze ingot, D = diamond
