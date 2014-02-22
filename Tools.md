@@ -33,18 +33,21 @@
 
 ### Crafting recipes
 * Battleaxe:
+
 MSM
 
 MSM
 
 OSO
 * Warhammer:
+
 MMM
 
 MSM
 
 OSO
 * Spear:
+
 OMO
 
 MSM
@@ -52,6 +55,7 @@ MSM
 OSO
 
 * Dagger:
+
 M
 
 S
