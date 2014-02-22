@@ -6,4 +6,6 @@ This is the wiki for the Lord of the Rings Minetest modpack/gamemode.![](http://
 * [Biomes](https://github.com/Amaz1/Lord-of-the-Test/wiki/Biomes)
 * [Tools](https://github.com/Amaz1/Lord-of-the-Test/wiki/Tools)
 * [Plants](https://github.com/Amaz1/Lord-of-the-Test/wiki/Plants)
+* [Trees](https://github.com/Amaz1/Lord-of-the-Test/wiki/Trees)
+* [Building Blocks](https://github.com/Amaz1/Lord-of-the-Test/wiki/Building-Blocks)
 * [Changelog](https://github.com/Amaz1/Lord-of-the-Test/wiki/Changelog)
