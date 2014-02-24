@@ -7,9 +7,9 @@ Planks are made by putting the trunk of the tree in the crafting grid.
 
 ### Ithildin
 * Ithildin is a block that either looks like normal stone or air during the day, but when night comes, it lights up, and the stone becomes passable...
-* Ithildin. During the day it is like nothing is there, but at night, it lights up.
-* Ithildin lamp. Same as above, except with a different texture.
-* Ithildin stone. Normal stone in the day, but at night, it lights up, and you can walk through it!
+* Normal Ithildin. During the day it is like nothing is there, but at night, it lights up and and you can walk through it.
+* Ithildin lamp. During the day it is like nothing is there, but at night, it lights up and you can't walk through it.
+* Ithildin stone. Normal stone in the day, but at night, it lights up, and you can walk through it.
 * Ithildin stone lamp. As above, except with a different texture, and you can't walk through it.
 
 The recipe for Ithildin is this:
