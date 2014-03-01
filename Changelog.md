@@ -1,3 +1,7 @@
+# Version 0.1.2.2 (Bugfixes)
+### Freeminer
+* Made default mapgen mapgen v7 for lottmapgen to work well
+
 # Version 0.1.2.1 (Bugfixes)
 ### Minetest
 * Remove lottother from depends.txt in lottores to prevent collision in gamemode
