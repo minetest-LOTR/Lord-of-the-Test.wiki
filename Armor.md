@@ -28,13 +28,13 @@ M= Material
 
 Helmet:
 
-HHH
+MMM
 
-H H
+M   M
 
 Chestplate:
 
-M M
+M   M
 
 MMM
 
@@ -44,15 +44,15 @@ Leggings:
 
 MMM
 
-M M
+M   M
 
-M M
+M   M
 
 Boots:
 
-M M
+M   M
 
-M M
+M   M
 
 Shield:
 
@@ -60,6 +60,6 @@ MMM
 
 MMM
 
- M
+   M
 
 
