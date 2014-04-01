@@ -24,17 +24,17 @@ Mithril
 ### Crafting
 There are 4 parts of a armor, Shield, Leggings, Helmet , Chestplate & Boots
 
-M= Material
+M= Material 0= Empty
 
 Helmet:
 
 MMM
 
-M   M
+M0M
 
 Chestplate:
 
-M   M
+M0M
 
 MMM
 
@@ -44,15 +44,15 @@ Leggings:
 
 MMM
 
-M   M
+M0M
 
-M   M
+M0M
 
 Boots:
 
-M   M
+M0M
 
-M   M
+M0M
 
 Shield:
 
@@ -60,6 +60,6 @@ MMM
 
 MMM
 
-   M
+0M0
 
 
