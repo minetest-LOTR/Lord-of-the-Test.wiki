@@ -1,3 +1,17 @@
+# Version 0.1.5
+
+* Addition of Armor
+* Addition of potions
+* Spider mob added
+* Addition of new crops
+* Honey 1 in 20 chance of getting it while harvesting flowers
+* Fireflies spawn randomly in lorien
+* Mobs Spawn more rarely
+* Corrected Drop for Pearl Ore
+* Changed screwdriver recipe
+* Added noises to most plants to make them look nicer
+* Changes in mobs, with increased health but decreased damage and some new models by AspireMint
+
 # Version 0.1.2.2 (Bugfixes)
 ### Freeminer
 * Made default mapgen mapgen v7 for lottmapgen to work well
