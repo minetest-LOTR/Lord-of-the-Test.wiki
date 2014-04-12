@@ -1,3 +1,14 @@
+# Version 0.1.6
+
+* Swords have wear added when attacking mobs
+* Changes in mobs armor
+* Wild melon and wild barley now spawn
+* Farming Plants now also spawn in Forest
+* Anniversary Cake Added (Anniversary Update)
+* Special Anniversary Tool Added (Anniversary Update)
+* Party Armor Added (Anniversary Update)
+* LOTT Anniversary Temple Added (Anniversary Update)
+
 # Version 0.1.5
 
 * Addition of Armor
@@ -11,6 +22,11 @@
 * Changed screwdriver recipe
 * Added noises to most plants to make them look nicer
 * Changes in mobs, with increased health but decreased damage and some new models by AspireMint
+* Mobs like Uruk Hai, Orcs and Battle Trolls, basically the mobs that spawn in Mordor, have troll faces (Hidden)(2013 April Fool's Day Update)
+* Tools are swapped, mithril tools became wood tools and wood tools became mithril tools (Hidden)
+* Mithril Swords shots chickens instead of attacking and the chickens are unkillable unless they drown in water or burn in lava (Hidden)(2013 April Fool's Day Update)
+* Mordor Mobs gives a item with the description "Trololol" which have no use at all (Hidden)(2013 April Fool's Day Update)
+* Crafting a mithril block will give you a block with troll faces all over it and the description "Happy April Fool's Day, ~ Lord Of The Test Developers" (Hidden)(2013 April Fool's Day Update)
 
 # Version 0.1.2.2 (Bugfixes)
 ### Freeminer
