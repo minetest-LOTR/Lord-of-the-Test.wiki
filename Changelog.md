@@ -4,6 +4,7 @@
 * Changes in mobs armor
 * Wild melon and wild barley now spawn
 * Farming Plants now also spawn in Forest
+* Armor Drop to bones upon death
 * Anniversary Cake Added (Anniversary Update)
 * Special Anniversary Tool Added (Anniversary Update)
 * Party Armor Added (Anniversary Update)
