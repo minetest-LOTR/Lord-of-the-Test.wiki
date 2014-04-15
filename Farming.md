@@ -1,4 +1,4 @@
-### **NOTE THAT THIS PAGE IS OUTDATED
+### **NOTE THAT THIS PAGE IS OUTDATED**
 ***
 
 ### Normal Plants
