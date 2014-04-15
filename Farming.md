@@ -1,4 +1,5 @@
-### **NOTE THAT THIS PAGE IS KIND OF OUTDATED**
+### **NOTE THAT THIS PAGE IS OUTDATED
+***
 
 ### Normal Plants
 There are some plants that can be farmed, to get their seeds, just go find them in the grassland biome, many vegetables/ herbs usually spawn there.
