@@ -1,4 +1,5 @@
-### **NOTE THAT THIS PAGE IS OUTDATED in how much hearts the plants grant u, this will be updated shortly**
+### **NOTE THAT THIS PAGE IS OUTDATED**
+The farming methods still work the same but the crops will grant relatively lower hearts as compared to what is stated in this page.
 ***
 
 ### Normal Plants
