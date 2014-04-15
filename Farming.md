@@ -1,4 +1,4 @@
-### **NOTE THAT THIS PAGE IS OUTDATED**
+### **NOTE THAT THIS PAGE IS OUTDATED in how much hearts the plants grant u, this will be updated shortly**
 ***
 
 ### Normal Plants
