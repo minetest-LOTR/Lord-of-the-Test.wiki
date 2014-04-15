@@ -1,3 +1,5 @@
+### **NOTE THAT THIS PAGE IS KIND OF OUTDATED**
+
 ### Normal Plants
 There are some plants that can be farmed, to get their seeds, just go find them in the grassland biome, many vegetables/ herbs usually spawn there.
 Once you got them, use a hoe to plow the land and add a water source nearby so the soil become moist enough for crops/ herbs to grow and also make sure that there are enough sunlight for them to grow, a plant would grow without sunlight.
