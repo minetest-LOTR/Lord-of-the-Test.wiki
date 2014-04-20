@@ -1,3 +1,8 @@
+# Version 0.1.7 (Easter Update)
+
+* Easter Bunnies Added (Easter Update)
+* Easter Eggs Added (Easter Update)
+
 # Version 0.1.6
 
 * Swords have wear added when attacking mobs
