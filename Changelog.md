@@ -1,4 +1,4 @@
-# Version 0.1.7 (Easter Update)
+# Version 0.1.7
 
 * Easter Bunnies Added (Easter Update)
 * Easter Eggs Added (Easter Update)
