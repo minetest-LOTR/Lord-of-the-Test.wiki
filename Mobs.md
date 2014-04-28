@@ -101,6 +101,8 @@
 * Spawns On = lottmapgen:mordor_stone
 * Drops = default:sword_steel, chance = 1 out of 100, min = 1, max = 1
 
+![An angry Uruk-Hai!](https://cdn.mediacru.sh/XfOpdN1C3cmV.png)
+
 ### Battle Troll
 * Health = 25
 * Armor = 100
@@ -110,6 +112,8 @@
 * Light Damage = 0
 * Spawns On = lottmapgen:mordor_stone
 * Drops = bones:bones, chance = 1 out of 1, min = 3, max = 3
+
+![A battle troll prepares for the kill!](https://cdn.mediacru.sh/GQAvIlvxJMVa.png)
 
 ### Half Troll
 * Health = 15
@@ -121,6 +125,8 @@
 * Spawns On = lottmapgen:mordor_stone, default:snow, default:snowblock
 * Drops = default:sword_steel, chance = 1 out of 100, min = 1, max = 1
 
+![A cold (and thus cross) half-troll.](https://cdn.mediacru.sh/dOdL49re53BU.png)
+
 ### Dead Men
 * Health = 1
 * Armor = Unlimited
@@ -131,6 +137,8 @@
 * Spawns On = default:stone
 * Drops = None
 
+![A Dead Man refuses to fight against Sauron.](https://cdn.mediacru.sh/i7GVS6tHN1fl.png)
+
 ### Troll
 * Health = 15
 * Armor = 100
@@ -140,6 +148,8 @@
 * Light Damage = 15
 * Spawns On = default:stone, default:snow, default:snowblock
 * Drops = default:stone, chance = 1 out of 1, min = 5, max = 7
+
+![A troll defends his territory.](https://cdn.mediacru.sh/TbFwCU3Ieyyo.png)
 
 ## Bosses
 ### Nazgul
