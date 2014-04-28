@@ -1,4 +1,4 @@
-# NOTE THAT THIS PAGE IS OUTDATED CURRENTLY, I WILL BE UPDATED SOON ENOUGH
+# NOTE THAT THIS PAGE IS OUTDATED CURRENTLY, IT WILL BE UPDATED SOON.
 ## Non-Hostile Mobs
 ### Elf
 * Health = 10
@@ -8,6 +8,7 @@
 * Light Damage = 0
 * Spawns On = lottplants:elanor, lottplants:niphredil, lottplants:lissuin, lottplants:mallorntree, lottplants:mallornleaf
 * Drops = None
+
 ![An elf of the woodland realm.](https://cdn.mediacru.sh/6APFSNY466yr.png)
 
 ### Ent
@@ -18,6 +19,8 @@
 * Light Damage = 0
 * Spawns On = default:leaves, lottplants:birchtree, lottplants:birchleaf, lottplants:rowanleaf, lottplants:elmleaf, lottplants:asphodel, lottplants:anemones, lottplants:eglantive, lottplants:iris
 * Drops = default:tree, chance = 1 out of 10, min = 5, max = 10
+
+![A massive guardian of the forest.](https://cdn.mediacru.sh/P_NJrw5ATj6O.png)
 
 ### Rohan Guard
 * Health = 10
@@ -37,6 +40,7 @@
 * Light Damage = 0
 * Spawns On = lottplants:mallos, lottplants:athelas, lottplants:pipeweed_wild, lottplants:corn_wild, lottplants:potato_wild, lottplants:mushroom_wild, lottplants:berries_wil, lottplants:turnips_wild, lottplants:tomatoes_wild, lottplants:cabbage_wild, lottplants:pilinehtar, lottplants:lebethrontree, lottplants:aldertree
 * Drops = bones:bones, chance = 1 out of 1, min = 1, max = 1
+
 ![A proud guard of Gondor!](https://cdn.mediacru.sh/sN1ecCEGkE6u.png)
 
 ### Hobbit
