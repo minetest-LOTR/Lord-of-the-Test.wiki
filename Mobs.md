@@ -31,6 +31,7 @@
 * Spawns On = lottplants:mallos, lottplants:athelas, lottplants:pipeweed_wild, lottplants:lebethrontree, lottplants:aldertree
 * Drops = default:sword_stone, chance = 1 out of 100, min = 1, max = 1
 
+![A Rohan Knight in all his finery, ](https://cdn.mediacru.sh/eg7_rbMh2RIC.png)
 
 ### Gondor Guard
 * Health = 10
@@ -52,6 +53,8 @@
 * Spawns On = flowers:...
 * Drops = flowers:rose, chance = 1 out of 1, min = 1, max = 1
 
+![A sweet little hobbit on his morning walk.](https://cdn.mediacru.sh/yImBvq9lEHQ7.png)
+
 ### Dwarf
 * Health = 10
 * Armor = 200
@@ -60,6 +63,8 @@
 * Light Damage = 0
 * Spawns On = default:stone
 * Drops = default:diamond, chance = 1 out of 30, min = 1, max = 2
+
+![A dwarf in his stony mine.](https://cdn.mediacru.sh/j-J73hQrdQ0Q.png)
 
 ## Hostile Mobs
 ### Dunlending
@@ -71,6 +76,8 @@
 * Light Damage = 0
 * Spawns On = lottplants:mallos, lottplants:athelas, lottplants:pipeweed_wild, lottplants:corn_wild, lottplants:potato_wild, lottplants:mushroom_wild, lottplants:berries_wil, lottplants:turnips_wild, lottplants:tomatoes_wild, lottplants:cabbage_wild, lottplants:pilinehtar, lottplants:lebethrontree, lottplants:aldertree
 * Drops = default:axe_stone, chance = 1 out of 100, min = 1, max = 1
+
+![A Dunderling helping protect his land!](https://cdn.mediacru.sh/DlFtVxJ7JaYm.png)
 
 ### Orc
 * Health = 7
