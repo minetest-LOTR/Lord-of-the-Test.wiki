@@ -8,6 +8,7 @@
 * Light Damage = 0
 * Spawns On = lottplants:elanor, lottplants:niphredil, lottplants:lissuin, lottplants:mallorntree, lottplants:mallornleaf
 * Drops = None
+![An elf of the woodland realm.](https://cdn.mediacru.sh/6APFSNY466yr.png)
 
 ### Ent
 * Health = 20
@@ -27,6 +28,7 @@
 * Spawns On = lottplants:mallos, lottplants:athelas, lottplants:pipeweed_wild, lottplants:lebethrontree, lottplants:aldertree
 * Drops = default:sword_stone, chance = 1 out of 100, min = 1, max = 1
 
+
 ### Gondor Guard
 * Health = 10
 * Armor = 200
@@ -35,6 +37,7 @@
 * Light Damage = 0
 * Spawns On = lottplants:mallos, lottplants:athelas, lottplants:pipeweed_wild, lottplants:corn_wild, lottplants:potato_wild, lottplants:mushroom_wild, lottplants:berries_wil, lottplants:turnips_wild, lottplants:tomatoes_wild, lottplants:cabbage_wild, lottplants:pilinehtar, lottplants:lebethrontree, lottplants:aldertree
 * Drops = bones:bones, chance = 1 out of 1, min = 1, max = 1
+![A proud guard of Gondor!](https://cdn.mediacru.sh/sN1ecCEGkE6u.png)
 
 ### Hobbit
 * Health = 5
