@@ -89,7 +89,7 @@
 * Spawns On = lottmapgen:mordor_stone
 * Drops = bones:bones, chance = 1 out of 1, min = 1, max = 1
 
-![An orc prepares to attack an invader!](https://mediacru.sh/3Xq1JwDax2Nh)
+![An orc prepares to attack an invader!](https://cdn.mediacru.sh/3Xq1JwDax2Nh.png)
 
 ### Uruk Hai
 * Health = 10
