@@ -164,6 +164,8 @@
 * Rarity = 1 out 10000 chance
 * Drops = lottores:mithril_ingot, chance = 1 out of 1, min = 1, max = 2
 
+![A attacking Nazgul.](https://cdn.mediacru.sh/W65Hbz7qDytK.png)
+
 ### Witch King
 * Health = 75
 * Armor = 50
@@ -176,6 +178,8 @@
 * Rarity = 1 out 30000 chance
 * Drops = lottores:mithril_ingot, chance = 1 out of 1, min = 5, max = 9
 
+![The Fearsome Witch King.](https://cdn.mediacru.sh/hTMdAYuL17E6.png)
+
 ### Balrog
 * Health = 100
 * Armor = 100
@@ -187,3 +191,5 @@
 * Spawns On = default:stone
 * Rarity = 1 out 70000 chance
 * Drops = lottores:mithril_ingot, chance = 1 out of 1, min = 50, max = 99
+
+![A massive beast of the underground!](https://cdn.mediacru.sh/qCr2Rb9iVJFS.png)
