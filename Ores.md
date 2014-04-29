@@ -4,7 +4,7 @@ Ores are materials that can be found deep underground, they usually can be craft
 ### Limestone Ores
 Limestone Ores are the most common ores and will spawn below the height of -10 in large numbers of 5. Huge clusters of 15 can be found below the height of -50.
 
-![Limestone ore/block with a limestone lump on top.](https://cdn.mediacru.sh/XCzixc35fwDW.png)
+![Limestone ore/block with a limestone lump on top.](https://cdn.mediacru.sh/rWxvapYHhnK2.png)
 
 ### Tin Ores
 Tin Ores are the second most common ores and will spawn below the height of -20 in large numbers of 5. Larger clusters of 10 can be found below the height of -61.
