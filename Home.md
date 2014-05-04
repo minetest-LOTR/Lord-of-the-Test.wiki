@@ -1,1 +1,2 @@
 This is the official wiki for the Lord of the Rings Minetest gamemode, Lord of the Test.![](http://i.imgur.com/xY4RaMb.png)
+Note that this wiki is still majorly work-in-progress, some of the information may be outdated while others are only partly complete.
