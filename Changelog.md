@@ -1,3 +1,22 @@
+# Version 0.2.0
+* Changed all wood materials according to each material hardness (Amaz)
+* Changed tree hardness (fishyWET)
+* Change in Troll texture (fishyWET)
+* Added lottthrowing (fishyWET)
+* Removed Easter Update (fishyWET)
+* Lottmobs updated according to the revamp lottmapgen (fishyWET)
+* Revamp of lottmapgen (fishyWET)
+* Desert Cobble Added (Amaz)
+* Added lottblocks. (Amaz)
+* Changed the texture for birch wood and planks. (Amaz)
+* Added more armors to lottarmor (Amaz)
+* Hud added but in developmental version and not used in the game since it collides with lottpotion's hud, enable it by removing the dot in front of the name of the hud mod (Amaz)
+* Some extra cooking recipes & materials added to lottfarming (fishyWET)
+* Farming soil now no longer turn back to dirt despite presence of some crops and crops are only placeable in their respective farming soil. (fishyWET)
+* Blocks being able to be crafted back to ingots. (fishyWET)
+* Changes in some lottores block textures. (fishyWET)
+* Changes in bones with new features added. (fishyWET)
+
 # Version 0.1.7
 
 * Easter Bunnies Added (Easter Update)
