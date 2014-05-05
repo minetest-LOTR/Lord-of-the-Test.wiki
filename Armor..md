@@ -27,3 +27,23 @@ The armor now is becoming some of the best you can find in the game. This is the
 
 ### Mithril armor.
 This is the best armor in the game. No other armor is as all round good as this. Other special armors beat it in single stats, but no other armor equals it in all round durability and protection.
+
+
+## Crafting.
+Crafting for all of the armors is done in the same way.
+Here are examples for steel armor:
+Helmet:
+
+![](https://cdn.mediacru.sh/fietTtIM7zVl.png)
+
+Chestplate:
+
+![](https://cdn.mediacru.sh/2k4dPDMMlbo1.png)
+
+Leggings:
+
+![](https://cdn.mediacru.sh/4US-Wl_17tjH.png)
+
+Boots:
+
+![](https://cdn.mediacru.sh/4US-Wl_17tjH.png)
