@@ -1,3 +1,5 @@
+This page will list all mobs in the latest version.
+
 ### **Non-Hostile Mobs:**
 
 ### Elf
@@ -9,6 +11,7 @@
 * Light Damage = 0
 
 ### Chicken
+
 * Health = 20
 * Armor = None
 * Water Damage = 0
