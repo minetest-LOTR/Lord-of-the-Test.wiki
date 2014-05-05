@@ -14,15 +14,8 @@
 * Water Damage = 0
 * Lava Damage = 20
 * Light Damage = 0
-
-### Ent
-![A massive guardian of the forest.](https://cdn.mediacru.sh/P_NJrw5ATj6O.png)
-* Health = 60
-* Armor = High
-* Water Damage = 0
-* Lava Damage = 60
-* Light Damage = 0
-* Drops = `default:tree`
+* Drops = `lottmobs:meat`
+Note that `lottmobs:meat` has a wrong texture now, it will be fixed later on
 
 ### Ent
 ![A massive guardian of the forest.](https://cdn.mediacru.sh/P_NJrw5ATj6O.png)
@@ -111,6 +104,7 @@
 
 ### Battle Troll
 ![A battle troll prepares for the kill!](https://cdn.mediacru.sh/GQAvIlvxJMVa.png)
+
 **Note that all trolls now have a grayish stony texture as of the latest update**
 * Health = 60
 * Armor = Low
@@ -143,6 +137,7 @@
 
 ### Troll
 ![A troll defends his territory.](https://cdn.mediacru.sh/TbFwCU3Ieyyo.png)
+
 **Note that all trolls now have a grayish stony texture as of the latest update**
 * Health = 60
 * Armor = High
