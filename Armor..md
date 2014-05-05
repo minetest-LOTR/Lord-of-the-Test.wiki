@@ -6,3 +6,24 @@ The basic armor is armor that is made from ores, and is nothing very special. It
 
 ### Training armor.
 Training armor is the weakest armor, and is good for just getting started off, or training. It is cheap, and made from wood.
+
+### Tin and Copper armor.
+Another fairly weak armor, stronger and more durable than training armor, and somewhat more expensive. Both tin and copper armor have the same stats.
+
+### Steel armor.
+Steel armor is a mid-way armor, not overly expensive, but not cheap either, offering fairly good protection and durability. 
+
+### Bronze armor. 
+This is the first of the three armors that are linked together with their stats. Bronze is more durable than silver, but does not offer quite as much protection. 
+
+### Silver armor.
+This armor provides better protection than bronze armor, but is slightly less durable. 
+
+### Gold armor.
+This armor provides protection that is equal to silver armor, and durability that equals the bronze armor. It has the best stats of silver and bronze armor.
+
+### Galvorn armor. 
+The armor now is becoming some of the best you can find in the game. This is the second best armor, only beaten by mirthil.
+
+### Mithril armor.
+This is the best armor in the game. No other armor is as all round good as this. Other special armors beat it in single stats, but no other armor equals it in all round durability and protection.
