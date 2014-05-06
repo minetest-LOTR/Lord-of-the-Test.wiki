@@ -11,7 +11,7 @@ This page will list all mobs in the latest version.
 * Light Damage = 0
 
 ### Chicken
-
+![Tiny Creatures crawling all over the lands](http://i.imgur.com/2ahE2SD.png)
 * Health = 20
 * Armor = None
 * Water Damage = 0
@@ -68,6 +68,7 @@ Note that `lottmobs:meat` has a wrong texture now, it will be fixed later on
 ### **Hostile Mobs:**
 
 ### Spider
+![Probably the scariest mob you will meet](http://i.imgur.com/0zDJfoF.png)
 * Health = 30
 * Armor = Low
 * Water Damage = 5
@@ -106,7 +107,7 @@ Note that `lottmobs:meat` has a wrong texture now, it will be fixed later on
 * Drops = `default:stone_sword`
 
 ### Battle Troll
-![A battle troll prepares for the kill!](https://cdn.mediacru.sh/GQAvIlvxJMVa.png)
+![A battle troll prepares for the kill!](http://i.imgur.com/CGNjxZR.png)
 
 **Note that all trolls now have a grayish stony texture as of the latest update**
 * Health = 60
@@ -139,7 +140,7 @@ Note that `lottmobs:meat` has a wrong texture now, it will be fixed later on
 * Drops = None
 
 ### Troll
-![A troll defends his territory.](https://cdn.mediacru.sh/TbFwCU3Ieyyo.png)
+![A troll defends his territory.](http://i.imgur.com/tdBgHjS.png)
 
 **Note that all trolls now have a grayish stony texture as of the latest update**
 * Health = 60
@@ -152,7 +153,7 @@ Note that `lottmobs:meat` has a wrong texture now, it will be fixed later on
 
 ## Bosses
 ### Nazgul
-![A attacking Nazgul.](https://cdn.mediacru.sh/W65Hbz7qDytK.png)
+![A attacking Nazgul.](http://i.imgur.com/oZ3xREU.png)
 * Health = 100
 * Armor = High
 * Damage = 10
