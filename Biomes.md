@@ -1,5 +1,5 @@
 ### Angmar Forest Biome `biome = 1`
-
+![The Realm of the Witch King](http://i.imgur.com/FMH3ojN.png)
 Rarity
 * Rare
 
@@ -24,7 +24,7 @@ Mobs
 * Troll
 
 ### Trollshaws Biome `biome = 3`
-
+![Home of the Trolls](http://i.imgur.com/ohfNqhI.png)
 Rarity
 * Moderate
 
@@ -47,7 +47,7 @@ Mobs
 * Half Troll
 
 ### Angmar Plains Biome `biome = 2`
-
+![](http://i.imgur.com/hzvxGKF.png)
 Rarity
 * Common
 
@@ -67,7 +67,7 @@ Mobs
 * Troll
 
 ### Lorien Biome `biome = 7`
-
+![Land of the Elves](http://i.imgur.com/hXNbUnu.png)
 Rarity
 * Rare
 
@@ -90,7 +90,7 @@ Mobs
 * Elf
 
 ### Fangorn Biome `biome = 9`
-
+![Trees that moves](http://i.imgur.com/TA0JWZ2.png)
 Rarity
 * Moderate
 
@@ -127,7 +127,7 @@ Mobs
 * Uruk Hai
 
 ### Mirkwood Biome `biome = 10`
-
+![Dark and corrupted](http://i.imgur.com/QtvtP2C.png)
 Rarity
 * Moderate
 
@@ -147,7 +147,7 @@ Mobs
 * Spider
 
 ### Mordor Biome `biome = 8`
-
+![Dark and gloomy lands of the Sauron's forces](http://i.imgur.com/fWyi26G.png)
 Rarity
 * Moderate
 
@@ -169,7 +169,7 @@ Mobs
 * Battle Troll
 
 ### Iron Hills Biome `biome = 11`
-
+![A heaven of iron for dwarves](http://i.imgur.com/65UZ16i.png)
 Rarity
 * Rare
 
@@ -191,7 +191,7 @@ Mobs
 
 ### Dunland Biome `biome = 4`
 `lottmapgen:dunland_grass`
-
+![Wild men roam free](http://i.imgur.com/vDPshid.png)
 Rarity
 * Moderate
 
@@ -213,7 +213,7 @@ Mobs
 * Dunlending
 
 ### Ithilien Biome `biome = 6`
-
+![The Flowering Lands](http://i.imgur.com/CxNRkvI.png)
 Rarity
 * Common
 
@@ -249,9 +249,10 @@ Flora
 * Iris Flower
 
 Mobs
+* -None-
 
 ### Gondor Biome `biome = 5`
-
+![Home of Men](http://i.imgur.com/fQU5ygl.png)
 Rarity
 * Common
 
@@ -289,7 +290,7 @@ Mobs
 * Gondor Guard
 
 ### Rohan Biome `biome = 12`
-
+![](http://i.imgur.com/dsHWh6E.png)
 Rarity
 * Moderate
 
@@ -323,7 +324,7 @@ Mobs
 * Rohan Guard
 
 ### Shire Biome `biome = 13`
-
+![](http://i.imgur.com/CbyEosD.png)
 Rarity
 * Moderate
 
