@@ -190,7 +190,6 @@ Mobs
 * Dwarf
 
 ### Dunland Biome `biome = 4`
-`lottmapgen:dunland_grass`
 ![Wild men roam free](http://i.imgur.com/vDPshid.png)
 Rarity
 * Moderate
