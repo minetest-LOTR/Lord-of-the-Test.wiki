@@ -1,172 +1,30 @@
 ### Angmar Forest Biome `biome = 1`
 ![The Realm of the Witch King](http://i.imgur.com/FMH3ojN.png)
-Rarity
-* Rare
-
-Surface
-* Mostly Snowblock with small patches of ice and frozenstone scattered around
-`default:snowblock ; default:ice ; lottmapgen:frozen_stone`
-
-Underground
-* Mostly Frozenstone with some tiny patches of ice
-`lottmapgen:frozen_stone ; default:ice`
-
-Flora
-* Pine Tree
-* Fir Tree
-* Beech Tree
-* Seregon Flower
-* Dry Shrub
-
-Mobs
-* Orc
-* Half Troll
-* Troll
+The Realm of the Witch King, a cold and dangerous biome, Orcs and Troll roam around here. Occasionally fearsome half-trolls are spotted here. Thick Snow blocks usually form the cold surface of the land with small patches of frozen water. On surfaces below the thick layer of snow, you will spot cold stones harden by the frozen water in the cracks of the stone. Firs and Pines pop out rarely in the land with a even rarer chance of beeches. Blood flowers, Seregon, pop out of the frozen stones. Dry shrubs can be found throughout the surface, result of the harsh cold weather of Angmar.
 
 ### Trollshaws Biome `biome = 3`
 ![Home of the Trolls](http://i.imgur.com/ohfNqhI.png)
-Rarity
-* Moderate
-
-Surface
-* Snow
-`default:snow`
-
-Underground
-* Dirt with Snow
-`default:dirt_with_snow`
-
-Flora
-* Beech Tree
-* Pine Tree
-* Fir Tree
-* Dry Shrub
-
-Mobs
-* Troll
-* Half Troll
+Home of the Trolls, a cold and forested area. In day, Half Trolls venture here, in night, Trolls roam their homeland. On the surface, thin layer of snow is spotted above dirt. Firs and Pines spawn here so commonly that it creates a forest, huge beeches may be spotted sometimes. In this cold land, no flowers strive only dry shrubs, the remains of the dead flowers who tried surviving here, is found.
 
 ### Angmar Plains Biome `biome = 2`
 ![](http://i.imgur.com/hzvxGKF.png)
-Rarity
-* Common
-
-Surface
-* Snowblock
-`default:snowblock`
-
-Underground
-* Dirt with Snow
-`default:dirt_with_snow`
-
-Flora
-* None
-
-Mobs
-* Half Troll
-* Troll
+These lands were once forested but those trees were cut down by the forces of Angmar. Now this harsh and cold land is devoid of flora and covered with thick snow. Forces of Angmar have long abandoned this wasteland and Trolls and Half Trolls which venture here from Trollshaws can be found.
 
 ### Lorien Biome `biome = 7`
 ![Land of the Elves](http://i.imgur.com/hXNbUnu.png)
-Rarity
-* Rare
-
-Surface
-* Lorien Grass
-`lottmapgen:lorien_grass`
-
-Underground
-* Dirt
-`default:dirt`
-
-Flora
-* Mallorn Tree
-* Jungle Grass
-* Elanor Flower
-* Lissuin Flower
-* Niphredil Flower
-
-Mobs
-* Elf
+Land of the Fair Elves, strange bluish lorien grass form the surface of the land. Tall golden mallorn trees grows here with occasional huge ones. Junglegrass grows here with a wide variety of flowers like Elanor, Lissuin, Niphredil, decorating the land like it is made out of fallen stars. Firefiles may be spotted hovering above flowers and friendly Elves will greet you while you walk across the land. 
 
 ### Fangorn Biome `biome = 9`
 ![Trees that moves](http://i.imgur.com/TA0JWZ2.png)
-Rarity
-* Moderate
-
-Surface
-* Fangorn Grass
-`lottmapgen:fangorn_grass`
-
-Underground
-* Dirt
-`default:dirt`
-
-Flora
-* Default Tree
-* Rowan Tree
-* Apple Tree
-* Birch Tree
-* Plum Tree
-* Elm Tree
-* Oak Tree
-* Pipeweed Plant
-* Barley Plant
-* Corn Plant
-* Potato Plant
-* Mushroom
-* Berry Plant
-* Turnip Plant
-* Tomato Plant
-* Cabbage Plant
-* Melon
-* Athelas Plant
-
-Mobs
-* Ent
-* Uruk Hai
+Realm of the Moving Trees. Fangorn grass form the surface of the land, but it is covered by the wide variety of trees that decided to make it's home here; some of which include apple trees, plum trees, oak trees and distinct trees with attractive red berries, rowan trees. Tall birches and elms will also grow in the canopy layer of the forested region. Wide variety of plants can also be spotted here, a great place to find farming crops. Moving trees, Ents, roam the land, guardians of the trees, protecting the land way from the evil Uruk Hai, forces of Saruman that will occasionally roam the land to search for wood.
 
 ### Mirkwood Biome `biome = 10`
 ![Dark and corrupted](http://i.imgur.com/QtvtP2C.png)
-Rarity
-* Moderate
-
-Surface
-* Mirkwood Grass
-`lottmapgen:mirkwood_grass`
-
-Underground
-* Dirt
-`default:dirt`
-
-Flora
-* Mirkwood Tree
-* Jungle Tree
-
-Mobs
-* Spider
+Dark and corrupted forested region. Found on the surface is dark mirkwood grass. Huge Mirkwood Trees and Jungle Trees cover the floor of the forest from any light. In the dark corners of the forest, huge spiders size of humans search for prey, anyone who is stupid enough to venture into there lair.
 
 ### Mordor Biome `biome = 8`
 ![Dark and gloomy lands of the Sauron's forces](http://i.imgur.com/fWyi26G.png)
-Rarity
-* Moderate
-
-Surface
-* Mordor Stone
-`lottmapgen:mordor_stone`
-
-Underground
-* Mordor Stone
-`lottmapgen:mordor_stone`
-
-Flora
-* Burned Tree
-* Brambles of Mordor
-
-Mobs
-* Orc
-* Uruk Hai
-* Battle Troll
+Evil, gloomy and dangerous lands of the Sauron forces. Dark ashed filled stone, Mordor Stone, fill the land with spiky Brambles of Mordor, only trees found here are ones that are burned. This land is the result of the volcanic eruptions and massive destruction. Sauron forces formed by Orcs, Uruk Hai, Battle Trolls constantly guard the land, making the land unsafe to venture. _One does not simply walk into Mordor_
 
 ### Iron Hills Biome `biome = 11`
 ![A heaven of iron for dwarves](http://i.imgur.com/65UZ16i.png)
