@@ -1,4 +1,5 @@
 # Version 0.2.5
+* Inventory plus removed (fishyWET)
 * Added Rings (Amaz)
 * Added random chest contents (Amaz)
 * Added Generated Strucutures. (fishyWET)
