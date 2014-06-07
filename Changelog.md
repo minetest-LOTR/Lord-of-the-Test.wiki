@@ -10,6 +10,7 @@
 * Crossbows Added (fishyWET)
 * Added guards based on npcf (fishyWET)
 * Added inventory gui change (Amaz)
+* Bones behaviour changes (Amaz)
 * Mobs behaviour changes (Amaz)
 
 # Version 0.2.0
