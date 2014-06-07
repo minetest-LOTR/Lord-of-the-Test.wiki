@@ -1,3 +1,16 @@
+# Version 0.2.5
+* Added Rings (Amaz)
+* Added random chest contents (Amaz)
+* Added Generated Strucutures. (fishyWET)
+* Geodes Crystal Appearance Changed (fishyWET)
+* Added Rideable Mobs (fishyWET)
+* Recipe Changes to recipes with diamond (fishyWET)
+* Removed Mese & Diamond Tools, decrease mithril's rarity, increase diamond's rarity (fishyWET)
+* Crossbows Added (fishyWET)
+* Added guards based on npcf (fishyWET)
+* Added inventory gui change (Amaz)
+* Mobs behaviour changes (Amaz)
+
 # Version 0.2.0
 * Changed all wood materials according to each material hardness (Amaz)
 * Changed tree hardness (fishyWET)
