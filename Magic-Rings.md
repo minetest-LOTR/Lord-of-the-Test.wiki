@@ -32,6 +32,12 @@ rough rock lump<br>
 Craft - Put the ring and lump in the crafting area to get two lumps of the material. The dwarf ring stays in the crafting area.
 
 # Craft
+Ring<br>
+
+To make a ring as a base for all the different kinds of rings you have to make ring silver.
+
+### **Materials  Craft  Output**
+
 
 
 
