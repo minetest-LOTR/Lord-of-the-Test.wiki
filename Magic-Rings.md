@@ -1,0 +1,32 @@
+Magic rings come in two kinds;
+Elven Rings
+Dwarf ring
+
+Both kinds of rings require a lot of material, time and digging. Some material needed are deep down in the ground and are rare. The rings are made in steps with crafting and cooking. But the reward is worth the work and does not wear out like other tools.
+
+# Elven Rings
+
+vilya - Sets your health to max every 30 seconds
+
+narya - Makes (good) mobs follow you
+
+nenya - Same armor stats as a full set of mithril
+
+Nenya is a piece of armour and should be placed with the rest of your armour. Both vilya and narya is recuired to be held in your hand, when you switch to another items the ring is not active. So when gathering an army of good mobs you can deactivate the ring so they attacks hostile mobs. When you use the ring they will only follow you and do not attack enemies like they usually do.
+
+# Dwarf Ring
+
+The dwarf ring reacts with some unrefined materials and duplicate them. It is a powerful tool and will make you ritch!
+
+**Materials it works with;**
+limestone lump
+silver lump
+tin lump
+lead lump
+coal lump
+iron lump
+copper lump
+gold lump
+rough rock lump
+
+
