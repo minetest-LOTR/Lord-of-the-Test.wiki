@@ -44,3 +44,4 @@ To make a ring as a base for all the different kinds of rings you have to make r
 **M O O**<br>
 **S S O**<br>
 **Output**: 1 Ring silver lump
+
