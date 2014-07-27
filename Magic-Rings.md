@@ -36,10 +36,11 @@ Ring<br>
 
 To make a ring as a base for all the different kinds of rings you have to make ring silver. The craft is shapeless but the silver should be divided in two.
 
-### **Materials               Craft           Output**<br>
-G  gold lump                 G O O<br>
-M  mithril lump              M O O           Ring silver lump<br>
-S   silver lump 2            S S O<br>
+**G**  gold lump<br>
+**M**  mithril lump<br>
+**S**   silver lump 2<br>
 
-
-
+**G O O**<br>
+**M O O**<br>
+**S S O**<br>
+**Output**: 1 Ring silver lump
