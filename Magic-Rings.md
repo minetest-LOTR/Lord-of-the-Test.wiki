@@ -19,7 +19,7 @@ Nenya is a piece of armour and should be placed with the rest of your armour. Bo
 The dwarf ring reacts with some unrefined materials and duplicate them. It is a powerful tool and will make you ritch!
 
 **Materials it works with;**
-limestone lump
+limestone lump<br>
 silver lump
 tin lump
 lead lump
