@@ -1,6 +1,6 @@
-Magic rings come in two kinds;
-Elven Rings
-Dwarf ring
+Magic rings come in two kinds;<br>
+Elven Rings<br>
+Dwarf ring<br>
 
 Both kinds of rings require a lot of material, time and digging. Some material needed are deep down in the ground and are rare. The rings are made in steps with crafting and cooking. But the reward is worth the work and does not wear out like other tools.
 
