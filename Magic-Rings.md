@@ -32,7 +32,7 @@ rough rock lump<br>
 Craft - Put the ring and lump in the crafting area to get two lumps of the material. The dwarf ring stays in the crafting area.
 
 # Craft
-Ring<br>
+**Ring**<br>
 
 To make a ring as a base for all the different kinds of rings you have to make ring silver. The craft is shapeless but the silver should be divided in two.
 
@@ -43,5 +43,6 @@ To make a ring as a base for all the different kinds of rings you have to make r
 **G O O**<br>
 **M O O**<br>
 **S S O**<br>
+
 **Output**: 1 Ring silver lump
 
