@@ -61,11 +61,11 @@ Next step is to make a ring with a gem. The craft for elven rings requires a whi
 **O R O**<br>
 **O O O**<br>
 
-# Almost magic ring - Elven Ring
+## Almost magic ring - Elven Ring
 
 Place the ring in the crafting area and surround it with rough rock lumps to get a ring with a mystic glow to it. Place it again in a furnace, this will take some time, so be patient.
 
-# Almost magic ring - Dwarf ring
+## Almost magic ring - Dwarf ring
 
 Make a purple gem ring from a basic ring and a purple gem. Surround the ring with mitril ingots to get a mithril ring and then surround the ring with rough rock lumps like the others to get an almost magic ring and cook it in the oven.
 
