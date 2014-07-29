@@ -6,13 +6,13 @@ Both kinds of rings require a lot of material, time and digging. Some material n
 
 # Elven Rings
 
-vilya - Sets your health to max every 30 seconds
+vilya - Keeps your health at max
 
-narya - Makes (good) mobs follow you
+narya - Makes good mobs follow you
 
-nenya - Same armor stats as a full set of mithril
+nenya - Better armor stats than a full set of mithril, with unlimited durability
 
-Nenya is a piece of armour and should be placed with the rest of your armour. Both vilya and narya is recuired to be held in your hand, when you switch to another items the ring is not active. So when gathering an army of good mobs you can deactivate the ring so they attacks hostile mobs. When you use the ring they will only follow you and do not attack enemies like they usually do.
+Nenya is a piece of armour and should be placed with the rest of your armour. Both vilya and narya is required to be held in your hand, when you switch to another items the ring is not active. So when gathering an army of good mobs you can deactivate the ring so they attacks hostile mobs. When you use the ring they will only follow you and do not attack enemies like they usually do.
 
 # Dwarf Ring
 
