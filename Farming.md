@@ -7,9 +7,11 @@ There are some plants that can be farmed, to get their seeds, just go find them 
 Once you got them, use a hoe to plow the land and add a water source nearby so the soil become moist enough for crops/ herbs to grow and also make sure that there are enough sunlight for them to grow, a plant would grow without sunlight.
 Plants that can be farmed:
 * Athelas (When eaten, it heals all you, leaving you with a full health bar)
+* Barley (When eaten, it give you 2 hearts) 
 * Berries (When eaten, it give you 2 hearts)
 * Cabbage (When eaten, it give you 2 hearts)
 * Corn (When eaten, it give you 3 hearts)
+* Melon (When eaten, it give you 2 hearts)
 * Pipeweed (When eaten, it give you 2 hearts)
 * Potato (When eaten, it give you 2 hearts)
 * Tomatoes (When eaten, it give you 2 hearts)
@@ -22,3 +24,13 @@ Types of Mushrooms:
 * Red Mushroom (When eaten, it give you 2 hearts, can also be placed as a decoration)
 * Blue Mushroom (When eaten, it give you 2 hearts, can also be placed as a decoration)
 * Green Mushroom (When eaten, it give you 2 hearts, can also be placed as a decoration)
+
+## Craft
+
+**Bowl**
+A bowl can be made to make soup from tomatoes or mushrooms. Craft three wooden planks like you would craft a bucket.
+
+**O O O**<br>
+**W O W**<br>
+**O W O**
+
