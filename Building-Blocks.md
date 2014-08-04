@@ -5,6 +5,14 @@ Planks are made by putting the trunk of the tree in the crafting grid.
 * Alder planks are made from the alder tree.
 * Lebethron planks are made from the lebthron tree.
 
+## Furniture
+### Tables
+Tables come in the 5 different woods, plain wood, alder, birch, lebethron, and mallorn. They need 6 planks of their respective wood, arranged like this:
+p p p
+p p p
+p n p
+(p = planks, n = nothing)
+
 ### Ithildin
 * Ithildin is a block that either looks like normal stone or air during the day, but when night comes, it lights up, and the stone becomes passable...
 * Normal Ithildin. During the day it is like nothing is there, but at night, it lights up and and you can walk through it.
