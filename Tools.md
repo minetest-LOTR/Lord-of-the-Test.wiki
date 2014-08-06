@@ -78,3 +78,29 @@ O S  O
 * Guide:
 
 M = material, S = stick, O = nothing, Si = steel ingot, B = bronze ingot, D = diamond
+
+### Screwdriver
+
+A screwdriver is a tool which can be used to rotate any nodes which face into some direction, for example: stairs.
+To apply the screwdriver, simply click with the left mouse button. The very first usage of a screwdriver does nothing.
+
+The screwdriver has four modes:
+
+1. Change rotation, don’t change axis direction.
+2. Keep pointed face in front, then rotate it.
+3. Change axis direction, reset rotation.
+4. Bring top in front, then rotate it. 
+
+The mode can be switched by pressing the sneak key (Shift usually) and the left mouse button at the same time. The current mode of the screwdriver is shown in the hotbar. If there’s no number, the screwdriver hasn’t been used before.
+
+**Crafting**
+Si - Steel ingot
+S - Stick
+
+**O O Si**
+
+**O Si O**
+
+**S O O**
+
+The screwdriver is a part of the default package but with a different recipe. Description from Minetestwiki http://wiki.minetest.net/Screwdriver
