@@ -30,6 +30,7 @@
 ### Special Tools
 * Elf Sword (Speedy and powerful weapons but costly to craft)
 * Orc Sword (Orc Equipment, does fairly good damage and don't cost so much to craft)
+* Bone scythe (Effective but costly to craft)
 
 ### Crafting recipes
 * Battleaxe:
@@ -75,9 +76,17 @@ O Si O
 
 O S  O
 
+* Bone scythe
+
+O B B
+
+O S O
+
+O S O
+
 * Guide:
 
-M = material, S = stick, O = nothing, Si = steel ingot, B = bronze ingot, D = diamond
+M = material, S = stick, O = nothing, Si = steel ingot, B = bronze ingot, D = diamond, B = skeleton body
 
 ### Screwdriver
 
