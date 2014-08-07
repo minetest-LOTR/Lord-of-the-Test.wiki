@@ -28,9 +28,20 @@ Types of Mushrooms:
 ## Craft
 
 **Bowl**
-A bowl can be made to make soup from tomatoes or mushrooms. Craft three wooden planks like you would craft a bucket.
+A bowl can be made to make soup from tomatos or mushrooms. Craft three wooden planks like you would craft a bucket.
 
 **O O O**<br>
 **W O W**<br>
 **O W O**
 
+Craft the bowl together with 3 cooked tomatoes or mushrooms to get one bowl of soup.
+
+- Tomatos
+**O O O**<br>
+**T T T**<br>
+**O B O**
+
+- Mushrooms
+**O O O**<br>
+**M M M**<br>
+**O B O**
