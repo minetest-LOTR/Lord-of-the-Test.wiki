@@ -36,12 +36,12 @@ A bowl can be made to make soup from tomatos or mushrooms. Craft three wooden pl
 
 Craft the bowl together with 3 cooked tomatoes or mushrooms to get one bowl of soup.
 
-- Tomatos
+- Tomatos<br>
 **O O O**<br>
 **T T T**<br>
 **O B O**
 
-- Mushrooms
+- Mushrooms<br>
 **O O O**<br>
 **M M M**<br>
 **O B O**
