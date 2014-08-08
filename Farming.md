@@ -20,6 +20,7 @@ Mushroom spores can also be found by finding mushroom in the grassland biome. Mu
 **G B G**<br>
 **G G G**
 [G = default:glass ; B = bones:bones ; E = Empty]
+
 Then point the bacteria fertilizer at default:tree and it should become decaying wood immediately with some white/ green/ orange substance at the top of the tree. Then just plant your mushroom spores there, and make sure it is a dark place. Green & Blue mushrooms will emit low amount of light for you to see them but red and brown mushroom will not emit any light.
 Types of Mushrooms:
 * Brown Mushroom (When eaten, it give you 2 hearts)
@@ -30,7 +31,7 @@ Types of Mushrooms:
 ## Craft
 
 **Bowl**
-A bowl can be made to make soup from tomatos or mushrooms. Craft three wooden planks like you would craft a bucket.
+A bowl can be made to make soup from tomatoes or mushrooms or for making salad. Craft three wooden planks like you would craft a bucket.
 
 - Bowl<br>
 **O O O**<br>
