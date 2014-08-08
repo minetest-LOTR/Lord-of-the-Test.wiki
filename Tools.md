@@ -1,5 +1,5 @@
 ### Types of Materials of the tools.
-(From Weaking to Strongest)
+(From Weakest to Strongest)
 * Wood *
 * Stone *
 * Steel *
@@ -113,3 +113,72 @@ S - Stick
 **S O O**
 
 The screwdriver is a part of the default package but with a different recipe. Description from Minetestwiki http://wiki.minetest.net/Screwdriver
+
+###Bow
+
+A bow is made from wood and string. And all available kinds of wood can be used.
+
+- Bow:<br>
+**St M E**<br>
+**St E M**<br>
+**St M E**<br>
+[M = material ; St = farming:string ; E = Empty]
+
+Materials;
+* Normal wood
+* Lebethron
+* Alder
+* Birch
+* Mallorn
+
+**Arrows:**<br>
+Arrows are crafted from two pieces of sticks and a material for the arrowhead.
+
+- Arrow:<br>
+**E E E**<br>
+**E E E**<br>
+**S S M**<br>
+[S = default:stick ; M = Material ; E = Empty]
+
+Materials;<br>
+*steel<br>
+*Mithril
+
+**Special arrows:**
+
+*Blue fire (blue torch as arrowhead) - Makes a lot of damage<br>
+*Fire (torch as arrowhead) - Sets things on fire<br>
+*Magical (mese as arrowhead) - teleports you to the place where it lands
+
+
+###Crossbow<br>
+The crossbow can be made with a number of different materials. But the recipe always calls for two pieces of string and two wooden planks.
+
+- Crossbow:<br>
+**E St M**<br>
+**W W M**<br>
+**E St M**<br>
+[W = default:wood ; St = farming:string ; E = Empty ; M = Material]
+
+Materials;<br>
+* Wood
+* Steel
+* Tin
+* Silver
+* Gold
+* Galvorn
+* Mithril 
+
+**Bolts**<br>
+The crossbow uses bolts, crafted from one steel ingot and a bolt head.
+
+- Arrow:<br>
+**E E E**<br>
+**E E E**<br>
+**E Si M**<br>
+[Si = default:steel_ingot ; M = Material ; E = Empty]
+
+Materials;<br>
+* Steel<br>
+* Mithril<br>
+* Fire bolt (torch as bolt head)
