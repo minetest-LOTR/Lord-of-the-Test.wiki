@@ -1,4 +1,4 @@
-## This page is moved to the [minetest wiki](http://wiki.minetest.net/Armor)
+### This page is moved to the [minetest wiki](http://wiki.minetest.net/Armor)
 
 Armor was added to the Lord of the Test in March 2014. It helps when fighting mobs, and journeying through dangerous terrain, as it reduces damage taken from falling, lava, mobs and other things. However, it will wear down, and if you are in the middle of Mordor when that happens, it's not good!
 
