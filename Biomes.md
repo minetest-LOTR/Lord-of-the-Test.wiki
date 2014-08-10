@@ -1,3 +1,5 @@
+### the content of thit page is moved to the [minetest wiki](http://wiki.minetest.net/Lord_of_the_Test)
+
 ### Angmar Forest Biome `biome = 1`
 ![The Realm of the Witch King](http://i.imgur.com/FMH3ojN.png)
 The Realm of the Witch King, a cold and dangerous biome, Orcs and Troll roam around here. Occasionally fearsome half-trolls are spotted here. Thick Snow blocks usually form the cold surface of the land with small patches of frozen water. On surfaces below the thick layer of snow, you will spot cold stones harden by the frozen water in the cracks of the stone. Firs and Pines pop out rarely in the land with a even rarer chance of beeches. Blood flowers, Seregon, pop out of the frozen stones. Dry shrubs can be found throughout the surface, result of the harsh cold weather of Angmar.
