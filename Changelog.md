@@ -4,7 +4,7 @@ Naming convention taken from Voxelands
 * Decoration Blocks Added (catninja)
 * Added screwdriver redo mod (Made by TenPlus)
 * Craft Guides Added (fishyWET)
-* Inventory GUI Changes [lottinventory] (fishyWET)
+* Inventory GUI Changes (lottinventory) (fishyWET)
 * Lottpotions Revamp (fishyWET)
 * Decoration Blocks & Bugfixes to Skeleton (Amaz)
 * Inventory/ Chests Background Images (Flipsels)
@@ -12,7 +12,7 @@ Naming convention taken from Voxelands
 * Hatches added (catninja)
 * Pearl texture changed (Flipsels)
 * Texture changes of Tin (Flipsels)
-* Banners Added [Uncraftable] (fishyWET)
+* Banners Added (Uncraftable) (fishyWET)
 * Fancy Hud Added & Hunger (Amaz)
 
 # Version 0.2.5
