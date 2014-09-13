@@ -1,3 +1,20 @@
+# Version 1409.00
+Naming convention taken from Voxelands
+* Changelog (Newest Commit to Oldest)
+* Decoration Blocks Added (catninja)
+* Added screwdriver redo mod (Made by TenPlus)
+* Craft Guides Added (fishyWET)
+* Inventory GUI Changes [lottinventory] (fishyWET)
+* Lottpotions Revamp (fishyWET)
+* Decoration Blocks & Bugfixes to Skeleton (Amaz)
+* Inventory/ Chests Background Images (Flipsels)
+* Lottclothes added (Flipsels)
+* Hatches added (catninja)
+* Pearl texture changed (Flipsels)
+* Texture changes of Tin (Flipsels)
+* Banners Added [Uncraftable] (fishyWET)
+* Fancy Hud Added & Hunger (Amaz)
+
 # Version 0.2.5
 * Inventory plus removed (fishyWET)
 * Added Rings (Amaz)
