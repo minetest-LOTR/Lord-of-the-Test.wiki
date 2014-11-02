@@ -1,3 +1,14 @@
+# Version 1411.00
+* Add raw meat to hunger
+* Make desert cobble cook into stone
+* Fix the wood chopping system
+* Added some boats (From the two ds...boat mods)
+* Make the armor model compatible with capes!
+* Fix the armor bar
+* Add smoke rings
+* Add a jumping effect to miruvor
+* Add an inventory to bookshelves
+
 # Version 1409.00
 Naming convention taken from Voxelands
 * Changelog (Newest Commit to Oldest)
