@@ -3,14 +3,14 @@
 Armor was added to the Lord of the Test in March 2014. It helps when fighting mobs, and journeying through dangerous terrain, as it reduces damage taken from falling, lava, mobs and other things. However, it will wear down, and if you are in the middle of Mordor when that happens, it's not good!
 
 ## Basic armor.
-![All of the basic armors.](https://cdn.mediacru.sh/s9ZLhswV0K9l.png)
-The basic armor is armor that is made from ores, and is nothing very special. It comes as training, tin, copper, steel, bronze, silver, gold, galvorn and mithril. A full set of armor consists of a shield a helmet, a chestplate, a pair of leggings, and a pair of boots. (The last two are just one item, so don't worry about having to make tons of stuff!)
+![All of the basic armors.](https://imgrush.com/s9ZLhswV0K9l.png)
+The basic armor is armor that is made from ores, and is nothing very special. It comes as wood, tin, copper, steel, bronze, silver, gold, galvorn and mithril. A full set of armor consists of a shield a helmet, a chestplate, a pair of leggings, and a pair of boots. (The last two are just one item, so don't worry about having to make tons of stuff!)
 
-### Training armor.
-Training armor is the weakest armor, and is good for just getting started off, or training. It is cheap, and made from wood.
+### Wood armor.
+Wood armor is the weakest armor, and is good for just getting started off, or training. It is cheap, and made from wood.
 
 ### Tin and Copper armor.
-Another fairly weak armor, stronger and more durable than training armor, and somewhat more expensive. Both tin and copper armor have the same stats.
+Another fairly weak armor, stronger and more durable than wood armor, and somewhat more expensive. Both tin and copper armor have the same stats.
 
 ### Steel armor.
 Steel armor is a mid-way armor, not overly expensive, but not cheap either, offering fairly good protection and durability. 
@@ -36,16 +36,16 @@ Crafting for all of the armors is done in the same way.
 Here are examples for steel armor:
 Helmet:
 
-![](https://cdn.mediacru.sh/fietTtIM7zVl.png)
+![](https://imgrush.com/fietTtIM7zVl.png)
 
 Chestplate:
 
-![](https://cdn.mediacru.sh/2k4dPDMMlbo1.png)
+![](https://imgrush.com/2k4dPDMMlbo1.png)
 
 Leggings:
 
-![](https://cdn.mediacru.sh/4US-Wl_17tjH.png)
+![](https://imgrush.com/4US-Wl_17tjH.png)
 
 Boots:
 
-![](https://cdn.mediacru.sh/4US-Wl_17tjH.png)
+![](https://imgrush.com/4US-Wl_17tjH.png)
