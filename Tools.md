@@ -3,14 +3,12 @@
 * Wood *
 * Stone *
 * Steel *
-* Copper *
+* Copper
 * Tin
 * Bronze *
 * Silver
-* Gold *
-* Mese *
+* Gold
 * Galvorn
-* Diamond *
 * Mithril
 
 *= Material is in default minetest game
