@@ -37,6 +37,8 @@
 - Made ridden horses able to swim
 - Added random mob skins
 
+---
+
 
 1409.00 to 1411.00:
 - Add raw meat to hunger
@@ -48,6 +50,8 @@
 - Add smoke rings
 - Add a jumping effect to miruvor
 - Add an inventory to bookshelves
+
+---
 
 0.2.5 to 1409.00:
 - Decoration Blocks Added (catninja)
@@ -64,6 +68,8 @@
 - Banners Added (Uncraftable) (fishyWET)
 - Fancy Hud Added & Hunger (Amaz)
 
+---
+
 0.2.0 to 0.2.5:
 - Inventory plus removed (fishyWET)
 - Added Rings (Amaz)
@@ -78,6 +84,8 @@
 - Added inventory gui change (Amaz)
 - Bones behaviour changes (Amaz)
 - Mobs behaviour changes (Amaz)
+
+---
 
 0.1.7 to 0.2.0:
 - Changed all wood materials according to each material hardness (Amaz)
@@ -98,9 +106,13 @@
 - Changes in some lottores block textures. (fishyWET)
 - Changes in bones with new features added. (fishyWET)
 
+---
+
 0.1.6 to 0.1.7:
 - Easter Bunnies Added (Easter Update)
 - Easter Eggs Added (Easter Update)
+
+---
 
 0.1.5 to 0.1.6:
 - Swords have wear added when attacking mobs
@@ -112,6 +124,8 @@
 - Special Anniversary Tool Added (Anniversary Update)
 - Party Armor Added (Anniversary Update)
 - LOTT Anniversary Temple Added (Anniversary Update)
+
+---
 
 0.1.2 to 0.1.5:
 - Addition of Armor
@@ -131,10 +145,14 @@
 - Mordor Mobs gives a item with the description "Trololol" which have no use at all (Hidden)(2013 April Fool's Day Update)
 - Crafting a mithril block will give you a block with troll faces all over it and the description "Happy April Fool's Day, ~ Lord Of The Test Developers" (Hidden)(2013 April Fool's Day Update)
 
+---
+
 0.1.2.1 to 0.1.2.2 (Bugfixes):
 
 **Freeminer**
 - Made default mapgen mapgen v7 for lottmapgen to work well
+
+---
 
 0.1.2 to 0.1.2.1 (Bugfixes):
 
@@ -148,6 +166,8 @@
 - Changed crafting of stone dagger
 - Cleared Freeminer's Mapgen v7 for lottmapgen to work well
 - Changed Minetest default game mods to Freeminer default game mods
+
+---
 
 0.1.2
 - Changed Spawning & Rarity of Mobs
