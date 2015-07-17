@@ -1,45 +1,83 @@
-# Version 1411.00
-* Add raw meat to hunger
-* Make desert cobble cook into stone
-* Fix the wood chopping system
-* Added some boats (From the two ds...boat mods)
-* Make the armor model compatible with capes!
-* Fix the armor bar
-* Add smoke rings
-* Add a jumping effect to miruvor
-* Add an inventory to bookshelves
+1411.00 to ???:
+- Removed give_initial_stuff
+- Made it possible to break into the "race" chests 
+- Added traders
+- Allowed generated structures to be protected if the areas mod is enabled
+- Made the "race" chests digable and craftable, and only openable by members of the race which the chest belongs to
+- Made mobs spawn in the generated buildings
+- Made trees "fall" when they are dug to help digging the bigger trees
+- Made new "dwarf tombs" spawn in dungeons
+- Switched lottmobs to the mobs-redo api
+- Rewrite lottplants & lottfarming. Seeds are no longer dropped by plants, but rather are crafted from the fruit.
+- Added young mallorn trees
+- Made the armour bar not count clothes as armour
+- Removed wear from clothes
+- Added female skins to lottclasses
+- Made the mapgen able to go higher into the sky
+- Added lottclasses
+- Added orc lamps
+- Added a dwarvern harp
+- Made not all the stone in the iron hills be iron
+- Added black water in Mordor
+- Made the water height customisable
+- Added black felt & fleece
+- Allowed either mapgen v5 and v7 to be chosen at the start of a game
+- Changed the background of craft books
+- Fixed unknown items in chests
+- Fixed the player's position when ridding a horse
+- Shrunk Ents' collision boxes to stop them getting stuck around trees
+- Added Junglewood wooden stuff
+- Made Mirkwood trees use jungle tree instead of default tree
+- Added pinewood wooden stuff
+- Added a pine tree node, and made piney trees use it instead of default tree
+- Allowed mallorn saplings to grow into either the big or the little trees
+- Replaced jungle grass in Lorien with "lorien grass"
+- Changed the way horses are tamed, they now appear directly on the ground, and don't go into one's inventory
+- Allowed the HUD bar to be transparent if the player chooses
+- Made ridden horses able to swim
+- Added random mob skins
 
-# Version 1409.00
-Naming convention taken from Voxelands
-* Changelog (Newest Commit to Oldest)
-* Decoration Blocks Added (catninja)
-* Added screwdriver redo mod (Made by TenPlus)
-* Craft Guides Added (fishyWET)
-* Inventory GUI Changes (lottinventory) (fishyWET)
-* Lottpotions Revamp (fishyWET)
-* Decoration Blocks & Bugfixes to Skeleton (Amaz)
-* Inventory/ Chests Background Images (Flipsels)
-* Lottclothes added (Flipsels)
-* Hatches added (catninja)
-* Pearl texture changed (Flipsels)
-* Texture changes of Tin (Flipsels)
-* Banners Added (Uncraftable) (fishyWET)
-* Fancy Hud Added & Hunger (Amaz)
 
-# Version 0.2.5
-* Inventory plus removed (fishyWET)
-* Added Rings (Amaz)
-* Added random chest contents (Amaz)
-* Added Generated Strucutures. (fishyWET)
-* Geodes Crystal Appearance Changed (fishyWET)
-* Added Rideable Mobs (fishyWET)
-* Recipe Changes to recipes with diamond (fishyWET)
-* Removed Mese & Diamond Tools, decrease mithril's rarity, increase diamond's rarity (fishyWET)
-* Crossbows Added (fishyWET)
-* Added guards based on npcf (fishyWET)
-* Added inventory gui change (Amaz)
-* Bones behaviour changes (Amaz)
-* Mobs behaviour changes (Amaz)
+1409.00 to 1411.00
+- Add raw meat to hunger
+- Make desert cobble cook into stone
+- Fix the wood chopping system
+- Added some boats (From the two ds...boat mods)
+- Make the armor model compatible with capes!
+- Fix the armor bar
+- Add smoke rings
+- Add a jumping effect to miruvor
+- Add an inventory to bookshelves
+
+0.2.5 to 1409.00:
+- Decoration Blocks Added (catninja)
+- Added screwdriver redo mod (Made by TenPlus)
+- Craft Guides Added (fishyWET)
+- Inventory GUI Changes (lottinventory) (fishyWET)
+- Lottpotions Revamp (fishyWET)
+- Decoration Blocks & Bugfixes to Skeleton (Amaz)
+- Inventory/ Chests Background Images (Flipsels)
+- Lottclothes added (Flipsels)
+- Hatches added (catninja)
+- Pearl texture changed (Flipsels)
+- Texture changes of Tin (Flipsels)
+- Banners Added (Uncraftable) (fishyWET)
+- Fancy Hud Added & Hunger (Amaz)
+
+0.2.0 to 0.2.5
+- Inventory plus removed (fishyWET)
+- Added Rings (Amaz)
+- Added random chest contents (Amaz)
+- Added Generated Strucutures. (fishyWET)
+- Geodes Crystal Appearance Changed (fishyWET)
+- Added Rideable Mobs (fishyWET)
+- Recipe Changes to recipes with diamond (fishyWET)
+- Removed Mese & Diamond Tools, decrease mithril's rarity, increase diamond's rarity (fishyWET)
+- Crossbows Added (fishyWET)
+- Added guards based on npcf (fishyWET)
+- Added inventory gui change (Amaz)
+- Bones behaviour changes (Amaz)
+- Mobs behaviour changes (Amaz)
 
 # Version 0.2.0
 * Changed all wood materials according to each material hardness (Amaz)
