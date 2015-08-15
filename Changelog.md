@@ -1,4 +1,14 @@
 1411.00 to ???:
+- Added orc food & medicine, inspired by the stuff Merry and Pippin are given on their long march
+- Added throwing axes
+- Made swords and other tolls wear down when they are used to attack players
+- Started to add wearable cloaks
+- Added raiding orcs and Ithilien rangers
+- Removed npcf/lottnpc and replaced them with guards from lottmobs
+- Removed beaches from Mordor, and shrunk all beaches
+- Made the header use proper Elvish
+- Improved the balrog model
+- Added elven rope
 - Removed give_initial_stuff
 - Made it possible to break into the "race" chests 
 - Added traders
@@ -8,7 +18,7 @@
 - Made trees "fall" when they are dug to help digging the bigger trees
 - Made new "dwarf tombs" spawn in dungeons
 - Switched lottmobs to the mobs-redo api
-- Rewrite lottplants & lottfarming. Seeds are no longer dropped by plants, but rather are crafted from the fruit.
+- Rewrote lottplants & lottfarming so that seeds are not longer dropped by plants, but rather are crafted from the fruit.
 - Added young mallorn trees
 - Made the armour bar not count clothes as armour
 - Removed wear from clothes
