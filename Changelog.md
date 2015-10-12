@@ -1,4 +1,10 @@
-1411.00 to ???:
+####1411.00 to 1.0.0:
+- Horses behave better
+- Improved mob drops
+- Added a warg mob
+- Lisence of code changed to LGPL v2.1
+- Added whistles
+- Added Elven clothes
 - Added orc food & medicine, inspired by the stuff Merry and Pippin are given on their long march
 - Added throwing axes
 - Made swords and other tolls wear down when they are used to attack players
@@ -50,7 +56,7 @@
 ---
 
 
-1409.00 to 1411.00:
+####1409.00 to 1411.00:
 - Add raw meat to hunger
 - Make desert cobble cook into stone
 - Fix the wood chopping system
@@ -63,7 +69,7 @@
 
 ---
 
-0.2.5 to 1409.00:
+####0.2.5 to 1409.00:
 - Decoration Blocks Added (catninja)
 - Added screwdriver redo mod (Made by TenPlus)
 - Craft Guides Added (fishyWET)
@@ -80,7 +86,7 @@
 
 ---
 
-0.2.0 to 0.2.5:
+####0.2.0 to 0.2.5:
 - Inventory plus removed (fishyWET)
 - Added Rings (Amaz)
 - Added random chest contents (Amaz)
@@ -97,7 +103,7 @@
 
 ---
 
-0.1.7 to 0.2.0:
+####0.1.7 to 0.2.0:
 - Changed all wood materials according to each material hardness (Amaz)
 - Changed tree hardness (fishyWET)
 - Change in Troll texture (fishyWET)
@@ -118,13 +124,13 @@
 
 ---
 
-0.1.6 to 0.1.7:
+####0.1.6 to 0.1.7:
 - Easter Bunnies Added (Easter Update)
 - Easter Eggs Added (Easter Update)
 
 ---
 
-0.1.5 to 0.1.6:
+####0.1.5 to 0.1.6:
 - Swords have wear added when attacking mobs
 - Changes in mobs armor
 - Wild melon and wild barley now spawn
@@ -137,7 +143,7 @@
 
 ---
 
-0.1.2 to 0.1.5:
+####0.1.2 to 0.1.5:
 - Addition of Armor
 - Addition of potions
 - Spider mob added
@@ -157,14 +163,14 @@
 
 ---
 
-0.1.2.1 to 0.1.2.2 (Bugfixes):
+####0.1.2.1 to 0.1.2.2 (Bugfixes):
 
 **Freeminer**
 - Made default mapgen mapgen v7 for lottmapgen to work well
 
 ---
 
-0.1.2 to 0.1.2.1 (Bugfixes):
+####0.1.2 to 0.1.2.1 (Bugfixes):
 
 **Minetest**
 - Remove lottother from depends.txt in lottores to prevent collision in gamemode
@@ -179,7 +185,7 @@
 
 ---
 
-0.1.2
+####0.1.2
 - Changed Spawning & Rarity of Mobs
 - Added lottmapgen & lottother & lottweapons
 - Changed Spawning of wild plants
