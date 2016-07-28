@@ -1,3 +1,27 @@
+####1.0.0 to ???:
+- Made mobs "talk" with the player on rightclick.
+- Replaced the HUD mod with the stamina mod
+- Removed diamonds from the game
+- Added dwarf houses
+- Added new banner textures, and made them craftable
+- Changed the dirt_with_grass textures to using colorize
+- Allowed trees to be made into stairs
+- Made mallorns, mirktrees and beeches use voxelmanip on mapgen
+- Added nicer textures for metal blocks
+- Changed limestone's behviour
+- Made signs, ladders & torches 3d
+- Added a biome blend setting
+- Improved the guard hiring stuff, and gave gaurds nametags!
+- Added a wizard race for server admins, who otherwise don't get a race.
+- Made armor only able to go in its proper slot. (Helmet in head slot, ect.)
+- Made players able to choose a race after joining. 
+- Changed the growth pattern of mallorn trees, so they slowly get bigger!
+- Added a gong!
+- Added spider poison, got by rightclicking on spiders with a glass bottle!
+- Numerous bug fixes!
+
+---
+
 ####1411.00 to 1.0.0:
 - Horses behave better
 - Improved mob drops
