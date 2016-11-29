@@ -11,13 +11,13 @@
 - Changed limestone's behviour
 - Made signs, ladders & torches 3d
 - Added a biome blend setting
-- Improved the guard hiring stuff, and gave gaurds nametags!
+- Improved the guard hiring stuff, and gave guards nametags!
 - Added a wizard race for server admins, who otherwise don't get a race.
-- Made armor only able to go in its proper slot. (Helmet in head slot, ect.)
+- Made armor only able to go in its proper slot. (Helmet in head slot, etc.)
 - Made players able to choose a race after joining. 
 - Changed the growth pattern of mallorn trees, so they slowly get bigger!
 - Added a gong!
-- Added spider poison, got by rightclicking on spiders with a glass bottle!
+- Added spider poison, acquired by rightclicking on spiders with a glass bottle!
 - Numerous bug fixes!
 
 ---
