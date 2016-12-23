@@ -18,6 +18,8 @@
 - Changed the growth pattern of mallorn trees, so they slowly get bigger!
 - Added a gong!
 - Added spider poison, acquired by rightclicking on spiders with a glass bottle!
+- New warg model & warg mount
+- Ranged attacks will be detected by mobs now
 - Numerous bug fixes!
 
 ---
