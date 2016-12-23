@@ -1,4 +1,4 @@
-####1.0.0 to ???:
+####1.0.0 to 1.1.0:
 - Made mobs "talk" with the player on rightclick.
 - Replaced the HUD mod with the stamina mod
 - Removed diamonds from the game
