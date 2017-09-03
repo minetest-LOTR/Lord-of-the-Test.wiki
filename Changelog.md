@@ -1,3 +1,14 @@
+#### 1.0.0 to ???:
+- Improved hobbit holes
+- Witch king & nazgul no longer destroy blocks
+- Added and updated some weapons - balrog whips
+- Added achievements
+- New gem and rings textures
+- Added and updated some new items from minetest_game
+- New creative inventory
+- Various bugfixes
+
+
 #### 1.0.0 to 1.1.0:
 - Made mobs "talk" with the player on rightclick.
 - Replaced the HUD mod with the stamina mod
