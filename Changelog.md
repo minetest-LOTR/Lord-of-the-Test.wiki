@@ -1,4 +1,6 @@
-#### 1.0.0 to ???:
+#### 1.1.0 to ???:
+- Bow reload time dependent on material
+- Added 5 minutes immunity to new spawns
 - Improved hobbit holes
 - Witch king & nazgul no longer destroy blocks
 - Added and updated some weapons - balrog whips
