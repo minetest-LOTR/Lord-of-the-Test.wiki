@@ -1,8 +1,7 @@
 ### Contribute to the LOTT wiki!
 
-As of the current state, the LOTT wiki is severely outdated;
-
-Maintaining the LOTT game itself is already hardwork for the development team.
+Maintaining the LOTT game itself is time-consuming enough for the development team.  
+As a result, the wiki is usually neglected, if you see something outdated, please help! 
 
 ----
 As long as you have a github account, feel free to edit any incorrect information/ add new pages.
