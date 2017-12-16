@@ -1,4 +1,10 @@
+#### 2.0.0 (Rewrite - Minetest: Third Age)
+-
+
 #### 1.1.0 to ???:
+- Update WorldEdit
+- Add functioning beds & chairs 
+- New names and reponses for mob interactions.
 - Bow reload time dependent on material
 - Added 5 minutes immunity to new spawns
 - Improved hobbit holes
