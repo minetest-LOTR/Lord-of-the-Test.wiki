@@ -34,21 +34,51 @@ This is the best armor in the game. No other armor is as all round good as this.
 ## Crafting.
 Crafting for all of the armors is done in the same way.
 Here are examples for steel armor:
+
 Shield:
 
-![Crafting Recipe for Shield](https://wiki.minetest.net/images/thumb/0/00/Copper_Ingot.png/32px-Copper_Ingot.png)
+|       |       |       |
+|-------|-------| ------|
+| Ingot | Ingot | Ingot |
+| Ingot | Ingot | Ingot |
+|       | Ingot |       |
+
 Helmet:
+
+|       |       |       |
+|-------|-------| ------|
+| Ingot | Ingot | Ingot |
+| Ingot |       | Ingot |
+|       |       |       |
 
 ![Crafting Recipe for Helmet](https://imgrush.com/fietTtIM7zVl.png)
 
 Chestplate:
 
+|       |       |       |
+|-------|-------| ------|
+| Ingot |       | Ingot |
+| Ingot | Ingot | Ingot |
+| Ingot | Ingot | Ingot |
+
 ![Crafting Recipe for Chestplate](https://imgrush.com/2k4dPDMMlbo1.png)
 
 Leggings:
 
+|       |       |       |
+|-------|-------| ------|
+| Ingot | Ingot | Ingot |
+| Ingot |       | Ingot |
+| Ingot |       | Ingot |
+
 ![Crafting Recipe for Leggings](https://imgrush.com/4US-Wl_17tjH.png)
 
 Boots:
+
+|       |       |       |
+|-------|-------| ------|
+|       |       |       |
+| Ingot |       | Ingot |
+| Ingot |       | Ingot |
 
 ![Crafting Recipe for Boots](https://imgrush.com/4US-Wl_17tjH.png)
