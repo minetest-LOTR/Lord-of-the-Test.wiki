@@ -36,16 +36,16 @@ Crafting for all of the armors is done in the same way.
 Here are examples for steel armor:
 Helmet:
 
-![](https://imgrush.com/fietTtIM7zVl.png)
+![Crafting Recipe for Helmet](https://imgrush.com/fietTtIM7zVl.png)
 
 Chestplate:
 
-![](https://imgrush.com/2k4dPDMMlbo1.png)
+![Crafting Recipe for Chestplate](https://imgrush.com/2k4dPDMMlbo1.png)
 
 Leggings:
 
-![](https://imgrush.com/4US-Wl_17tjH.png)
+![Crafting Recipe for Leggings](https://imgrush.com/4US-Wl_17tjH.png)
 
 Boots:
 
-![](https://imgrush.com/4US-Wl_17tjH.png)
+![Crafting Recipe for Boots](https://imgrush.com/4US-Wl_17tjH.png)
