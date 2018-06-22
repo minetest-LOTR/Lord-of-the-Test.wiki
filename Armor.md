@@ -35,7 +35,7 @@ This is the best armor in the game. No other armor is as all round good as this.
 Crafting for all of the armors is done in the same way.
 Here are examples for steel armor:
 
-Shield:
+### Shield:
 
 |       |       |       |
 |-------|-------| ------|
@@ -43,7 +43,7 @@ Shield:
 | Ingot | Ingot | Ingot |
 |       | Ingot |       |
 
-Helmet:
+### Helmet:
 
 |       |       |       |
 |-------|-------| ------|
@@ -53,7 +53,7 @@ Helmet:
 
 ![Crafting Recipe for Helmet](https://imgrush.com/fietTtIM7zVl.png)
 
-Chestplate:
+### Chestplate:
 
 |       |       |       |
 |-------|-------| ------|
@@ -63,7 +63,7 @@ Chestplate:
 
 ![Crafting Recipe for Chestplate](https://imgrush.com/2k4dPDMMlbo1.png)
 
-Leggings:
+### Leggings:
 
 |       |       |       |
 |-------|-------| ------|
@@ -73,7 +73,7 @@ Leggings:
 
 ![Crafting Recipe for Leggings](https://imgrush.com/4US-Wl_17tjH.png)
 
-Boots:
+### Boots:
 
 |       |       |       |
 |-------|-------| ------|
