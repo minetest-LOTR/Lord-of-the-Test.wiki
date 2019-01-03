@@ -25,7 +25,7 @@ Realm of the Moving Trees. Fangorn grass form the surface of the land, but it is
 ![Trees that moves](http://i.imgur.com/TA0JWZ2.png)
 ---
 ### Mirkwood Biome `biome = 10`
-Dark and corrupted forested region. Found on the surface is dark mirkwood grass. Huge Mirkwood Trees and Jungle Trees cover the floor of the forest from any light. In the dark corners of the forest, huge spiders size of humans search for prey, anyone who is stupid enough to venture into there lair.
+Dark and corrupted forested region. Found on the surface is dark mirkwood grass. Huge Mirkwood Trees and Jungle Trees cover the floor of the forest from any light. In the dark corners of the forest, huge spiders size of humans search for prey, anyone who is stupid enough to venture into their lair.
 
 ![Dark and corrupted](http://i.imgur.com/QtvtP2C.png)
 ---
@@ -53,6 +53,7 @@ Flora
 
 Mobs
 * Dwarf
+* Half-Trolls (Spawn on the snow in the pine trees)
 
 ### Dunland Biome `biome = 4`
 ![Wild men roam free](http://i.imgur.com/vDPshid.png)
@@ -113,7 +114,8 @@ Flora
 * Iris Flower
 
 Mobs
-* -None-
+* Rangers (Men)
+* Orcs (At night)
 
 ### Gondor Biome `biome = 5`
 ![Home of Men](http://i.imgur.com/fQU5ygl.png)
@@ -152,6 +154,7 @@ Flora
 Mobs
 * Chicken
 * Gondor Guard
+* Orcs (At night)
 
 ### Rohan Biome `biome = 12`
 ![](http://i.imgur.com/dsHWh6E.png)
@@ -186,6 +189,7 @@ Flora
 Mobs
 * Chicken
 * Rohan Guard
+* Orcs (At night)
 
 ### Shire Biome `biome = 13`
 ![](http://i.imgur.com/CbyEosD.png)
