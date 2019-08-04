@@ -1,8 +1,4 @@
 ![](https://raw.githubusercontent.com/minetest-LOTT/Lord-of-the-Test/master/menu/header.png)
-
-Welcome to the Official Wiki.  
-The wiki is currently outdated for most parts.
-
 As of the latest version, ingame guides are available to provide more up-to-date information.
 Please refer to those instead.
 
