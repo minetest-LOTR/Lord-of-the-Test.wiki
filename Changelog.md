@@ -17,7 +17,7 @@
 - Ability to smelt weapons back into ingots (at a disadvantage)
 - Mese and mithril spawns have been modified and made significantly rare
 - New footstep sounds
-- Revoked rings power and abilities - Added ring corruption status - Added ring destruction
+- Reworked rings power and abilities - Added ring corruption status - Added ring destruction
 - Made pearls tradeable for gold
 - Added orc iron/steel
 - Several alloy recipes have been converted to using the dual furnace instead
