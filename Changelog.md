@@ -11,9 +11,17 @@
 - Witch king & nazgul no longer destroy blocks
 - Added and updated some weapons - balrog whips
 - Added achievements
-- New gem and rings textures
+- New gem, ores and rings textures
 - Added and updated some new items from minetest_game
 - New creative inventory
+- Ability to smelt weapons back into ingots (at a disadvantage)
+- Mese and mithril spawns have been modified and made significantly rare
+- New footstep sounds
+- Revoked rings power and abilities - Added ring corruption status - Added ring destruction
+- Made pearls tradeable for gold
+- Added orc iron/steel
+- Several alloy recipes have been converted to using the dual furnace instead
+- Add guides - Serves as ingame wiki
 - Various bugfixes
 
 
