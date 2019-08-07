@@ -1,7 +1,7 @@
 #### 2.0.0 (Rewrite - Minetest: Third Age)
 -
 
-#### 1.1.0 to ???:
+#### 1.1.0 to 1.2.0: (The End of the Road ... for now)
 - Update WorldEdit
 - Add functioning beds & chairs 
 - New names and reponses for mob interactions.
